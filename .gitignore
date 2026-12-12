@@ -1,0 +1,4 @@
+# Firmware files and object-file zips are attached to GitHub Releases, not committed: git history would keep every one forever
+*.bin
+*.zip
+open-source-notices.html
