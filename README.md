@@ -43,11 +43,11 @@ On an iPhone or iPad, the file goes to the **Files** app, in **Downloads**.
 ### 2. Open the display's settings page
 
 **If your display is on your home Wi-Fi:** on a device on the same Wi-Fi, open the display's address in a web browser. The
-display shows its address (such as `192.168.1.57`) for 8 seconds each time it's plugged in. On most phones and computers you can
-also use its name, like `http://rave-1a2b.local`, as shown on the Setup page.
+display shows its address, a set of numbers with dots, for 8 seconds each time it's plugged in. On most phones and computers
+you can also use the name ending in `.local` that the Setup page shows.
 
-**If your display uses its own Wi-Fi network:** the screen shows the network's name (like `Rave-1A2B`) and its 8-digit
-password. On your device, open the Wi-Fi settings and join that network with that password. The settings page opens by itself;
+**If your display uses its own Wi-Fi network:** the screen shows the network's name and its 8-digit password, both unique to
+your display. On your device, open the Wi-Fi settings and join that network with that password. The settings page opens by itself;
 if it doesn't, open a web browser and go to `http://192.168.4.1`. To see the name and password again, unplug the display and
 plug it back in.
 
